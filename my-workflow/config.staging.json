@@ -1,0 +1,5 @@
+{
+  "chainSelectorName": "ethereum-testnet-sepolia",
+  "marketAddress": "0x6431a034dE2a5974B89187865217B672c926413b",
+  "gasLimit": 500000
+}
